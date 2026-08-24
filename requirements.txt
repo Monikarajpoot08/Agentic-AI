@@ -1,0 +1,39 @@
+# Gemini
+google-generativeai: : 2.19.0
+
+# LangChain Gemini
+langchain-google-genai : 4.3.5
+
+# LANGCHAIN CORE + LCEL
+langchain==0.3.27
+langchain-core==0.3.74
+langchain-community==0.3.27
+langchain-text-splitters==0.3.9
+
+# LANGGRAPH
+# Multi-agent orchestration / agent workflow
+langgraph==0.6.6
+langgraph-checkpoint==2.1.1
+langgraph-prebuilt==0.6.4
+
+# Web search tool
+tavily-python==0.7.11
+langchain-tavily==0.2.11
+
+# BEAUTIFULSOUP
+# Web scraping / HTML parsing
+beautifulsoup4==4.13.4
+lxml==6.0.0
+requests==2.32.4
+
+#ENVIRONMENT VARIABLES
+python-dotenv==1.1.1
+
+# DATA VALIDATION / STRUCTURED OUTPUT
+pydantic==2.11.7
+pydantic-settings==2.10.1
+typing-extensions==4.14.1
+
+# HTTP / ASYNC SUPPORT
+httpx==0.28.1
+aiohttp==3.12.15
