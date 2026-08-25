@@ -1,5 +1,5 @@
 # LangChain Gemini
-langchain-google-genai==4.3.5
+langchain-google-genai==2.1.12
 
 # LANGCHAIN CORE + LCEL
 langchain==0.3.27
