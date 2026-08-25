@@ -1,8 +1,8 @@
 # Gemini
-google-generativeai: : 2.19.0
+google-generativeai==2.19.0
 
 # LangChain Gemini
-langchain-google-genai : 4.3.5
+langchain-google-genai==4.3.5
 
 # LANGCHAIN CORE + LCEL
 langchain==0.3.27
